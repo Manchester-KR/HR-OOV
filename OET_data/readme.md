@@ -13,6 +13,7 @@ For mention-level-(out-of-KB-discovery), the data has `syn_attr` and `syn_full` 
 
 Data folder structure:
 
+```
 └───MM-S14-Disease
 |   |   mention-level-(out-of-KB-discovery) # Mention-level data
 |   |   |   syn_attr # synonym as attributes 
@@ -77,6 +78,7 @@ Data folder structure:
 |   |   |   SNOMEDCT-US-20140901-CPP-edges-all.jsonl    # edge catalogue (atomic+complex), list of jsons.
 |   |   |   SNOMEDCT-US-20140901-CPP-final.owl # .owl file of the older KB
 |   |   |   SNOMEDCT-US-20170301-CPP-final.owl # .owl file of the newer KB
+```
 
 JSON keys for mention-level data:
     
@@ -119,9 +121,11 @@ Acknowledgement:
     DeepOnto library https://github.com/KRR-Oxford/DeepOnto
     snomed-owl-toolkit https://github.com/IHTSDO/snomed-owl-toolkit
 
-p.s. Note that we renamed the sub-folder names after running the scripts for easier understanding.
-     The original sub-folder names are below:     
+Note that we renamed the sub-folder names after running the scripts for easier understanding. The original sub-folder names are below:
+
+```
         st21pv_syn_attr-all-complexEdge-filt        -> mention-level-(out-of-KB-discovery)/syn_attr
         st21pv_syn_full-all-complexEdge-filt        -> mention-level-(out-of-KB-discovery)/syn_full
         st21pv_syn_attr-all-complexEdge-unsup       -> mention-level-(concept-placement)
         st21pv_syn_attr-all-complexEdge-edges-final -> mention-edge-pair-level
+```
